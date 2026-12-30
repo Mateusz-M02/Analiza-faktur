@@ -1,0 +1,6 @@
+[
+  {"id": "FV/01", "kwota": 1200.50, "termin": "2026-11-10", "oplacona": false},
+  {"id": "FV/02", "kwota": -50.00, "termin": "2026-12-01", "oplacona": false},
+  {"id": "FV/03", "kwota": 300.00, "termin": "2026-13-45", "oplacona": false},
+  {"id": "FV/04", "kwota": 850.00, "termin": "2026-10-05", "oplacona": true}
+]

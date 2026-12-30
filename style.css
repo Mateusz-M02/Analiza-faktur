@@ -1,0 +1,48 @@
+body {
+    font-family: Arial, sans-serif;
+    background-color: #f4f6f8;
+    color: #333;
+    max-width: 900px;
+    margin: 40px auto;
+    padding: 20px;
+}
+
+h1, h2 {
+    color: #243447;
+}
+
+input[type="file"] {
+    margin: 10px 0;
+}
+
+#results {
+    background-color: white;
+    padding: 20px;
+    margin-top: 20px;
+    border-radius: 8px;
+}
+
+table {
+    width: 100%;
+    border-collapse: collapse;
+    margin-bottom: 20px;
+}
+
+th, td {
+    border: 1px solid #ddd;
+    padding: 12px;
+    text-align: left;
+}
+
+th {
+    background-color: #e9eef3;
+}
+
+#totalAmount {
+    font-weight: bold;
+}
+
+#errorMessage,
+#invalidTable td:last-child {
+    color: #b91c1c;
+}

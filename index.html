@@ -1,0 +1,52 @@
+<!DOCTYPE html>
+<html lang="pl">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <link rel="stylesheet" href="style.css">
+    <script src="script.js" defer></script>
+    <title>Analiza faktur</title>
+    <title>Document</title>
+</head>
+<body>
+    <h1>Analiza faktur</h1>
+    <label for="fileInput">Wybierz plik z fakturami:</label>
+    <input type="file" id="fileInput" accept=".json"></input>
+        <p id="errorMessage"></p>
+
+    <section id="results" hidden>
+
+        <h2>Podsumowanie</h2>
+
+        <p>Zaległe faktury: <span id="overdueCount">0</span></p>
+        <p>Błędne rekordy: <span id="invalidCount">0</span></p>
+        <p>Łączna kwota: <span id="totalAmount">0,00 zł</span></p>
+
+        <h2>Nieopłacone faktury po terminie</h2>
+
+        <table>
+        <thead>
+            <tr>
+                <th>Identyfikator</th>
+                <th>Termin płatności</th>
+                <th>Kwota</th>
+            </tr>
+            </thead>
+        <tbody id="overdueTable"></tbody>
+        </table>
+
+        <h2>Błędne rekordy</h2>
+
+        <table>
+        <thead>
+            <tr>
+                <th>Identyfikator</th>
+                <th>Przyczyna błędu</th>
+            </tr>
+        </thead>
+        <tbody id="invalidTable"></tbody>
+        </table>
+
+    </section>
+</body>
+</html>
